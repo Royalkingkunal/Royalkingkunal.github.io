@@ -585,6 +585,140 @@
       background: rgba(255, 255, 255, 0.12);
     }
 
+    .link-apk {
+      background: rgba(16, 185, 129, 0.15);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: #34d399;
+    }
+
+    .link-apk:hover {
+      background: rgba(16, 185, 129, 0.25);
+      color: #fff;
+    }
+
+    .link-disabled {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      color: #94a3b8;
+      cursor: default;
+      user-select: none;
+    }
+
+    .project-media-wrap {
+      width: 100%;
+      height: 165px;
+      border-radius: 14px;
+      overflow: hidden;
+      margin-bottom: 18px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: #090e18;
+      position: relative;
+    }
+
+    .project-media-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .project-card:hover .project-media-img {
+      transform: scale(1.03);
+    }
+
+    .status-pill.status-dev {
+      background: rgba(245, 158, 11, 0.12);
+      border-color: rgba(245, 158, 11, 0.35);
+      color: #fbbf24;
+    }
+
+    .status-pill.status-archival {
+      background: rgba(16, 185, 129, 0.12);
+      border-color: rgba(16, 185, 129, 0.35);
+      color: #34d399;
+    }
+
+    .status-pill.status-gpl {
+      background: rgba(56, 189, 248, 0.12);
+      border-color: rgba(56, 189, 248, 0.35);
+      color: #38bdf8;
+    }
+
+    .project-insights {
+      margin: 16px 0 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 12px;
+      padding: 14px;
+    }
+
+    .insight-row {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .insight-tag {
+      font-size: 11px;
+      font-family: var(--font-mono);
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .insight-tag-problem {
+      color: #f87171;
+    }
+
+    .insight-tag-role {
+      color: #38bdf8;
+    }
+
+    .insight-tag-solved {
+      color: #34d399;
+    }
+
+    .insight-desc {
+      font-size: 13px;
+      color: #cbd5e1;
+      line-height: 1.5;
+    }
+
+    .callout-attribution {
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin: 12px 0 16px;
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: #bae6fd;
+    }
+
+    .callout-attribution a {
+      color: #fff;
+      font-weight: 600;
+      text-decoration: underline;
+    }
+
+    .callout-disclaimer {
+      background: rgba(245, 158, 11, 0.08);
+      border: 1px solid rgba(245, 158, 11, 0.25);
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin: 12px 0 16px;
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: #fde68a;
+    }
+
     /* Skills Matrix */
     .skills-wrapper {
       display: grid;
@@ -857,8 +991,8 @@
     <!-- Stats Ribbon -->
     <div class="stats-ribbon">
       <div class="stat-item">
-        <div class="stat-num">5<span>+</span></div>
-        <div class="stat-label">Applications Built</div>
+        <div class="stat-num">4</div>
+        <div class="stat-label">Featured Projects</div>
       </div>
       <div class="stat-item">
         <div class="stat-num">80<span>+</span></div>
@@ -866,11 +1000,11 @@
       </div>
       <div class="stat-item">
         <div class="stat-num">100<span>%</span></div>
-        <div class="stat-label">Open Source &amp; Privacy-First</div>
+        <div class="stat-label">Privacy-Focused (Zero Data Selling)</div>
       </div>
       <div class="stat-item">
-        <div class="stat-num">4K</div>
-        <div class="stat-label">High-Performance Media Engine</div>
+        <div class="stat-num">2</div>
+        <div class="stat-label">Native Android Builds</div>
       </div>
     </div>
 
@@ -884,103 +1018,198 @@
       <div class="projects-grid">
         <!-- Project 1: BMTC Bus Explorer -->
         <div class="project-card">
+          <div class="project-media-wrap">
+            <img src="assets/bmtc-preview.png" alt="BMTC Bus Explorer Live Interactive Map &amp; Corridor Directory" class="project-media-img" loading="lazy" />
+          </div>
           <div class="project-top">
             <div class="project-icon-row">
               <div class="project-badge-icon" style="background: rgba(240, 27, 72, 0.15); border-color: rgba(240, 27, 72, 0.4);">
                 🚌
               </div>
-              <span class="status-pill">Live Production</span>
+              <span class="status-pill">Android APK &amp; Web</span>
             </div>
             <h3 class="project-title">BMTC Bus Explorer</h3>
             <p class="project-desc">
-              Real-time Bengaluru bus tracking platform with live GPS bus locations on an interactive map, 80+ route directory, fare calculator, and Shakti scheme travel guide.
+              Bengaluru public transit navigator featuring interactive corridor mapping across 80+ routes, timetable models, Shakti travel scheme guide, fare calculator, and device GPS proximity detection for nearest bus stops.
             </p>
             <div class="tech-stack-chips">
               <span class="tech-chip">Android (Java)</span>
-              <span class="tech-chip">Firebase</span>
               <span class="tech-chip">Leaflet Maps</span>
+              <span class="tech-chip">OpenStreetMap</span>
+              <span class="tech-chip">Firebase Auth</span>
               <span class="tech-chip">PWA</span>
             </div>
-          </div>
-          <div class="project-links">
-            <a href="https://bmtclive.blogspot.com/" target="_blank" rel="noopener noreferrer" class="link-btn link-demo">Live Map</a>
-            <a href="https://github.com/Royalkingkunal/BMTC_Bus_Explorer" target="_blank" rel="noopener noreferrer" class="link-btn link-code">GitHub</a>
-          </div>
-        </div>
 
-        <!-- Project 2: Media Downloader -->
-        <div class="project-card">
-          <div class="project-top">
-            <div class="project-icon-row">
-              <div class="project-badge-icon" style="background: rgba(16, 185, 129, 0.15); border-color: rgba(16, 185, 129, 0.4);">
-                ⚡
+            <div class="project-insights">
+              <div class="insight-row">
+                <span class="insight-tag insight-tag-problem">⚠️ Problem</span>
+                <span class="insight-desc">Daily commuters face confusion navigating Bengaluru's vast bus network without lightweight, accessible bilingual route guides and offline fare calculators.</span>
               </div>
-              <span class="status-pill">High Speed</span>
-            </div>
-            <h3 class="project-title">Media Downloader (SaveAnyClip)</h3>
-            <p class="project-desc">
-              High-throughput video and audio extraction engine. Download social media clips, reels, and stories in 4K/1080p MP4 or high-fidelity 320kbps MP3 audio with instant stream preview.
-            </p>
-            <div class="tech-stack-chips">
-              <span class="tech-chip">Node.js</span>
-              <span class="tech-chip">Express API</span>
-              <span class="tech-chip">yt-dlp</span>
-              <span class="tech-chip">FFmpeg</span>
+              <div class="insight-row">
+                <span class="insight-tag insight-tag-role">🛠️ My Role</span>
+                <span class="insight-desc">Full-Stack &amp; Android Developer — engineered the responsive bilingual web app, compiled the standalone Android APK, and integrated Firebase favorites synchronization.</span>
+              </div>
+              <div class="insight-row">
+                <span class="insight-tag insight-tag-solved">🎯 Hardest Thing Solved</span>
+                <span class="insight-desc">Eliminated mobile viewport height collapse using dynamic viewport units (<code style="font-family:var(--font-mono); color:#38bdf8;">100dvh</code>) and built a DOM-capture touch interception system to protect active preview trials.</span>
+              </div>
             </div>
           </div>
           <div class="project-links">
-            <a href="https://github.com/Royalkingkunal" target="_blank" rel="noopener noreferrer" class="link-btn link-demo">Engine Details</a>
-            <a href="https://github.com/Royalkingkunal" target="_blank" rel="noopener noreferrer" class="link-btn link-code">Source</a>
+            <a href="https://bmtclive.blogspot.com/" target="_blank" rel="noopener noreferrer" class="link-btn link-demo">Live Web App</a>
+            <a href="BMTCBusExplorer.apk" download class="link-btn link-apk" title="Download BMTC Bus Explorer Android APK">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Download APK
+            </a>
+            <a href="https://github.com/Royalkingkunal/BMTC_Bus_Explorer" target="_blank" rel="noopener noreferrer" class="link-btn link-code">GitHub Repo</a>
           </div>
         </div>
 
-        <!-- Project 3: SimpMusic -->
+        <!-- Project 2: SimpMusic (Showcase & Packaging) -->
         <div class="project-card">
+          <div class="project-media-wrap">
+            <img src="assets/simpmusic-preview.png" alt="SimpMusic Audio Player App &amp; Web Showcase" class="project-media-img" loading="lazy" />
+          </div>
           <div class="project-top">
             <div class="project-icon-row">
               <div class="project-badge-icon" style="background: rgba(56, 189, 248, 0.15); border-color: rgba(56, 189, 248, 0.4);">
                 🎵
               </div>
-              <span class="status-pill">Audio App</span>
+              <span class="status-pill status-gpl">GPL-3.0 Upstream</span>
             </div>
-            <h3 class="project-title">SimpMusic App &amp; Landing</h3>
+            <h3 class="project-title">SimpMusic (Showcase &amp; Client Packaging)</h3>
+
+            <div class="callout-attribution">
+              <strong>Upstream Credit &amp; GPL-3.0 License:</strong>
+              The SimpMusic Android application and audio playback engine were originally developed by <strong>Nguyen Duc Tuan Minh</strong> under the <a href="https://github.com/maxrave-dev/SimpMusic" target="_blank" rel="noopener noreferrer">GNU General Public License v3.0</a>. My independent contribution is building the dedicated responsive web landing page showcase and standalone client packaging distributions.
+            </div>
+
             <p class="project-desc">
-              Clean, lightweight music streaming and local audio playback app for Android. Ad-free audio listening with background playback, playlist management, and sleek Material design.
+              Dedicated web landing showcase and packaged client distribution for the open-source SimpMusic music player. Highlights ad-free playback, background audio streaming, playlist sync, and modern Material design.
             </p>
             <div class="tech-stack-chips">
-              <span class="tech-chip">Android</span>
+              <span class="tech-chip">GPL-3.0 Upstream</span>
+              <span class="tech-chip">HTML5 / Modern CSS</span>
+              <span class="tech-chip">JavaScript PWA</span>
               <span class="tech-chip">Audio Engine</span>
-              <span class="tech-chip">Material You</span>
+              <span class="tech-chip">Android Packaging</span>
+            </div>
+
+            <div class="project-insights">
+              <div class="insight-row">
+                <span class="insight-tag insight-tag-problem">⚠️ Problem</span>
+                <span class="insight-desc">The upstream open-source music player needed an accessible web landing showcase and touch-friendly web audio preview player for mobile discovery.</span>
+              </div>
+              <div class="insight-row">
+                <span class="insight-tag insight-tag-role">🛠️ My Role</span>
+                <span class="insight-desc">Web Developer &amp; Packaging Maintainer — designed the responsive landing portal (<code style="font-family:var(--font-mono); color:#38bdf8;">SimpMusicLanding</code>), embedded audio preview, and packaged cross-platform mobile distributions.</span>
+              </div>
+              <div class="insight-row">
+                <span class="insight-tag insight-tag-solved">🎯 Hardest Thing Solved</span>
+                <span class="insight-desc">Engineered lightweight browser audio preview controls and touch progress scrubbers without background playback stalling or licensing conflicts with upstream GPL-3.0.</span>
+              </div>
             </div>
           </div>
           <div class="project-links">
-            <a href="https://github.com/Royalkingkunal" target="_blank" rel="noopener noreferrer" class="link-btn link-demo">Explore App</a>
-            <a href="https://github.com/Royalkingkunal" target="_blank" rel="noopener noreferrer" class="link-btn link-code">GitHub</a>
+            <a href="https://github.com/maxrave-dev/SimpMusic" target="_blank" rel="noopener noreferrer" class="link-btn link-demo">Original App (GPL-3.0)</a>
+            <a href="https://github.com/Royalkingkunal" target="_blank" rel="noopener noreferrer" class="link-btn link-code">Showcase Work</a>
           </div>
         </div>
 
-        <!-- Project 4: PingFix Gaming Utility -->
+        <!-- Project 3: PingFix Gaming Utility -->
         <div class="project-card">
+          <div class="project-media-wrap">
+            <img src="assets/pingfix-preview.png" alt="PingFix Experimental Network Diagnostic Tool" class="project-media-img" loading="lazy" />
+          </div>
           <div class="project-top">
             <div class="project-icon-row">
               <div class="project-badge-icon" style="background: rgba(245, 158, 11, 0.15); border-color: rgba(245, 158, 11, 0.4);">
                 📡
               </div>
-              <span class="status-pill">Utility Tool</span>
+              <span class="status-pill status-dev">In Development / Experimental</span>
             </div>
             <h3 class="project-title">PingFix Optimizer</h3>
             <p class="project-desc">
-              Mobile network latency stabilizer and DNS routing tool engineered to minimize jitter and packet loss during online gaming and competitive multiplayer sessions.
+              Experimental Android network diagnostic tool testing custom DNS resolver configurations (Cloudflare 1.1.1.1, Google 8.8.8.8) and TCP socket handshake response times to evaluate hostname lookup latency during mobile gaming.
             </p>
             <div class="tech-stack-chips">
-              <span class="tech-chip">Android Tools</span>
-              <span class="tech-chip">Networking</span>
-              <span class="tech-chip">DNS Optimization</span>
+              <span class="tech-chip">Android (Smali/Java)</span>
+              <span class="tech-chip">DNS Benchmark</span>
+              <span class="tech-chip">TCP Handshake</span>
+              <span class="tech-chip">Experimental</span>
+            </div>
+
+            <div class="project-insights">
+              <div class="insight-row">
+                <span class="insight-tag insight-tag-problem">⚠️ Problem</span>
+                <span class="insight-desc">Sluggish ISP default DNS resolvers create initial connection latency spikes when mobile games query game server addresses.</span>
+              </div>
+              <div class="insight-row">
+                <span class="insight-tag insight-tag-role">🛠️ My Role</span>
+                <span class="insight-desc">Systems Researcher &amp; Android Developer — wrote socket handshake timing loops and DNS resolution benchmarks to gather real-world carrier telemetry.</span>
+              </div>
+              <div class="insight-row">
+                <span class="insight-tag insight-tag-solved">🎯 Hardest Thing Solved</span>
+                <span class="insight-desc">Achieved reproducible non-root TCP socket latency measurements across cellular radio state transitions (LTE/5G) without false positives.</span>
+              </div>
             </div>
           </div>
           <div class="project-links">
-            <a href="https://github.com/Royalkingkunal" target="_blank" rel="noopener noreferrer" class="link-btn link-demo">Details</a>
-            <a href="https://github.com/Royalkingkunal" target="_blank" rel="noopener noreferrer" class="link-btn link-code">GitHub</a>
+            <span class="link-btn link-disabled">Status: Experimental Research</span>
+          </div>
+        </div>
+
+        <!-- Project 4: Personal Media Archiver -->
+        <div class="project-card">
+          <div class="project-media-wrap">
+            <img src="assets/media-preview.png" alt="Personal Media Archiver Self-Hosted Converter" class="project-media-img" loading="lazy" />
+          </div>
+          <div class="project-top">
+            <div class="project-icon-row">
+              <div class="project-badge-icon" style="background: rgba(16, 185, 129, 0.15); border-color: rgba(16, 185, 129, 0.4);">
+                ⚡
+              </div>
+              <span class="status-pill status-archival">Self-Hosted Utility</span>
+            </div>
+            <h3 class="project-title">Personal Media Archiver</h3>
+
+            <div class="callout-disclaimer">
+              <strong>Authorized Personal Use Only:</strong>
+              Engineered exclusively for self-hosted backup and transcoding of media that you personally own or have explicit permission to archive. Users are responsible for complying with third-party service terms and copyright laws.
+            </div>
+
+            <p class="project-desc">
+              Self-hosted media transcoding and local backup utility for creator-owned video and audio content. Converts and preserves user media in 1080p/4K MP4 or 320kbps MP3 audio via local Node.js and FFmpeg pipelines.
+            </p>
+            <div class="tech-stack-chips">
+              <span class="tech-chip">Node.js</span>
+              <span class="tech-chip">Express API</span>
+              <span class="tech-chip">FFmpeg</span>
+              <span class="tech-chip">yt-dlp</span>
+              <span class="tech-chip">Local Archival</span>
+            </div>
+
+            <div class="project-insights">
+              <div class="insight-row">
+                <span class="insight-tag insight-tag-problem">⚠️ Problem</span>
+                <span class="insight-desc">Content creators and self-hosters lack lightweight, private tools to transcode and archive their own high-bitrate media files locally without third-party cloud leaks.</span>
+              </div>
+              <div class="insight-row">
+                <span class="insight-tag insight-tag-role">🛠️ My Role</span>
+                <span class="insight-desc">Backend Engineer — designed the Node.js Express REST API, automated child-process FFmpeg transcoding pipelines, and handled audio track demuxing.</span>
+              </div>
+              <div class="insight-row">
+                <span class="insight-tag insight-tag-solved">🎯 Hardest Thing Solved</span>
+                <span class="insight-desc">Prevented memory starvation during high-throughput 4K video transcoding on constrained servers by implementing stream piping and process queue throttling.</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-links">
+            <span class="link-btn link-disabled">Self-Hosted / Private Pipeline</span>
           </div>
         </div>
       </div>
